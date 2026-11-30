@@ -43,6 +43,8 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.2 4.2 9.4 4l1.4 4.2-1.9 1.4c1 2.3 3.1 4.5 5.5 5.6l1.4-2 4.2 1.4-.2 3.3c-.2 1.3-1.2 2.1-2.5 2C10.4 19.4 4.6 13.6 4.1 6.7c-.1-1.4.8-2.4 2.1-2.5z"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.2c-.2 4.3.2 9.3 0 13.6M5.2 12.1c4.3-.3 9.3.1 13.6-.1"/></symbol>
   <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.2 12.1c4.3-.3 9.3.1 13.6-.1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6c1.6 1.5 3 3 4.4 4.6 3-3.8 6.1-7.3 9.6-10.6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M14.6 6.2c-1.9 2-3.8 3.9-5.6 5.8 1.9 1.9 3.8 3.8 5.6 5.8"/></symbol>
 </svg>
 <!--/sprite-->
 
@@ -80,28 +82,32 @@
   </div>
 </header>
 
-<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="القائمة">
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="القائمة" data-lenis-prevent>
   <div class="mobile-menu__top">
-    <img src="assets/logo-light.png" alt="روائع النحت" width="449" height="153">
+    <img src="assets/logo.png" alt="روائع النحت" width="449" height="153">
     <button class="icon-btn" type="button" aria-label="إغلاق القائمة" data-menu-close>
       <svg class="icon"><use href="#i-close"/></svg>
     </button>
   </div>
   <nav aria-label="قائمة الجوال">
-    <a href="shop.html">كل القطع <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=incense">المباخر <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=sculpture">المنحوتات <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=najdi">الأبواب النجدية <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=furniture">الأثاث <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=decor">الديكور <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="shop.html?c=gifts">الهدايا <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
-    <a href="index.html#projects">مشاريع خاصة <svg class="icon icon--dir"><use href="#i-arrow"/></svg></a>
+    <a href="shop.html">كل القطع <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?sale=1">العروض <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <p class="mobile-menu__label">الصالات</p>
+    <a href="shop.html?c=incense">المباخر <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=sculpture">المنحوتات <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=najdi">الأبواب النجدية <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=stone">الحجريات <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=furniture">الأثاث <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=decor">الديكور <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="shop.html?c=gifts">الهدايا <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="index.html#projects">مشاريع خاصة <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
   </nav>
   <div class="mobile-menu__foot">
-    <span>بصمة الطبيعة</span>
-    <a href="https://wa.me/966555131045" target="_blank" rel="noopener">واتساب: <span class="num" dir="ltr">+966 55 513 1045</span></a>
+    <a href="https://wa.me/966555131045" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-wa"/></svg> واتساب</a>
+    <a href="tel:+966555131045"><svg class="icon icon--sm"><use href="#i-phone"/></svg> <span class="num" dir="ltr">+966 55 513 1045</span></a>
   </div>
 </div>
+
 
 <div class="search-panel" id="search-panel" role="search">
   <form action="shop.html" method="get">
@@ -115,141 +121,101 @@
 
 <main id="main">
 
-  <!-- ===== Hero ===== -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__text">
-      <p class="eyebrow" data-hero-in>منحوتات خشبية يدوية، من مصنعنا إلى بيتك</p>
-      <h1 id="hero-title">
-        <span class="line"><span>بصمة</span></span>
-        <span class="line line--accent"><span>الطبيعة</span></span>
-      </h1>
-      <p class="hero__lead" data-hero-in>قطع منحوتة يدوياً من جذوع الخشب الطبيعي وجذوره. الطبيعة رسمت عروقها قبلنا، والإزميل أكمل الحكاية.</p>
-      <div class="hero__cta" data-hero-in>
-        <a class="btn" href="shop.html">تسوّق المجموعة</a>
-        <a class="link-arrow" href="https://wa.me/966555131045?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%D8%A9" target="_blank" rel="noopener">
-          اسألنا عن قطعة على واتساب
-          <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg>
-        </a>
+  <!-- ===== Hero: dark gallery with a hall explorer ===== -->
+  <section class="hero2 on-dark" aria-labelledby="hero-title">
+    <div class="hero2__rings" aria-hidden="true" data-rings="bg"></div>
+    <div class="hero2__inner">
+      <div class="hero2__text">
+        <p class="eyebrow" data-hero-in>متجر المنحوتات الخشبية الطبيعية</p>
+        <h1 id="hero-title">
+          <span class="line"><span>بصمة</span></span>
+          <span class="line line--accent"><span>الطبيعة</span></span>
+        </h1>
+        <p class="hero2__lead" data-hero-in>مباخر ومنحوتات وأبواب نجدية وأثاث، منحوتة يدوياً من جذوع الخشب الطبيعي في مصنعنا، وتوصلك لباب بيتك.</p>
+        <div class="hero2__cta" data-hero-in>
+          <a class="btn btn--gold" href="shop.html">تسوّق كل القطع</a>
+          <a class="link-arrow" href="shop.html?sale=1">عروض المعرض <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
+        </div>
+        <dl class="hero2__stats" data-hero-in>
+          <div><dt>قطعة في المتجر</dt><dd class="num">+380</dd></div>
+          <div><dt>صالات للتسوق</dt><dd class="num">7</dd></div>
+          <div><dt>نحت يدوي</dt><dd>بمصنعنا</dd></div>
+        </dl>
       </div>
-    </div>
 
-    <div class="hero__media">
-      <figure class="arch hero__arch">
-        <span class="arch__crown" data-ornament data-hero-orn></span>
-        <a class="arch__frame" href="product.html?id=389375892" aria-label="منحوتة الباب التراثي المتشعب">
-          <img src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=900,onerror=redirect,format=auto/jmzez/iNjGr6EBAtYh2vMpphNKdhDCQxVz3twwe9D2r69V.png"
-               srcset="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=600,onerror=redirect,format=auto/jmzez/iNjGr6EBAtYh2vMpphNKdhDCQxVz3twwe9D2r69V.png 600w,
-                       https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=900,onerror=redirect,format=auto/jmzez/iNjGr6EBAtYh2vMpphNKdhDCQxVz3twwe9D2r69V.png 900w,
-                       https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=1300,onerror=redirect,format=auto/jmzez/iNjGr6EBAtYh2vMpphNKdhDCQxVz3twwe9D2r69V.png 1300w"
-               sizes="(min-width: 900px) 460px, 90vw"
-               width="900" height="900" fetchpriority="high"
-               alt="منحوتة خشبية لباب تراثي محفور داخل جذع شجرة طبيعي متشعب">
-        </a>
-      </figure>
-      <figure class="arch hero__small" data-hero-in>
-        <a class="arch__frame" href="product.html?id=348962708" aria-label="مبخرة خشبية نجدية">
-          <img src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,onerror=redirect,format=auto/jmzez/hUu78aCFwZTJbJYidBECiG9zsxDN5kCJurGR1KwK.jpg"
-               width="400" height="400" alt="مبخرة خشبية نجدية بباب محفور ووعاء ذهبي للجمر">
-        </a>
-      </figure>
-      <a class="label hero__label" href="product.html?id=389375892" data-hero-in>
-        <span class="label__no num">القطعة 01</span>
-        <span class="label__name">منحوتة «الباب التراثي المتشعب»</span>
-        <span class="label__meta"><span>جذع طبيعي منحوت يدوياً</span><span class="num">650 ر.س</span></span>
-      </a>
+      <div class="explorer" data-explorer data-hero-in>
+        <div class="explorer__tabs" role="tablist" aria-label="تصفّح الصالات" data-ex-tabs></div>
+        <div class="explorer__stage" data-ex-stage>
+          <span class="arch__crown" data-ornament></span>
+        </div>
+        <div class="explorer__foot">
+          <div>
+            <p class="explorer__name" data-ex-name>المباخر</p>
+            <p class="explorer__meta" data-ex-meta></p>
+          </div>
+          <a class="btn btn--light" href="shop.html?c=incense" data-ex-link>تسوّق الصالة</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== Halls (categories) ===== -->
-  <section class="sec halls" aria-labelledby="halls-title">
+  <!-- ===== Shop by hall ===== -->
+  <section class="halls2" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="sec-head sec-head--split" style="margin-bottom:0">
+        <h2 id="halls-title" style="font-size:var(--t-xl)">تسوّق حسب الصالة</h2>
+        <a class="link-arrow" href="shop.html">كل القطع <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="halls2__track" data-render="halls"></div>
+    </div>
+  </section>
+
+  <!-- ===== Picks: tabbed product grid ===== -->
+  <section class="sec picks" aria-labelledby="picks-title" style="padding-top:var(--s-6)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="orn-rule orn-rule--start" data-ornament data-draw></div>
+        <h2 id="picks-title">مختارات المعرض</h2>
+      </div>
+      <div class="tabs-row" role="tablist" aria-label="تصفية المختارات" data-picks-tabs></div>
+      <div class="pgrid" data-render="picks"></div>
+      <div class="picks__more"><a class="btn" href="shop.html">تسوّق كل القطع</a></div>
+    </div>
+  </section>
+
+  <!-- ===== Unique pieces ===== -->
+  <section class="sec unique" aria-labelledby="unique-title">
     <div class="wrap">
       <div class="sec-head sec-head--split">
         <div>
-          <div class="orn-rule orn-rule--start" data-ornament data-draw></div>
-          <h2 id="halls-title">صالات المعرض</h2>
-          <p>سبع صالات، لكل صالة خشبها ومزاجها. ابدأ من اللي يشبه بيتك.</p>
+          <p class="eyebrow">نسخة واحدة فقط</p>
+          <h2 id="unique-title">قطع لا تتكرر</h2>
+          <p>الخشب الطبيعي ما يعطي نفس الشكل مرتين. كل قطعة هنا موجودة بنسخة واحدة.</p>
         </div>
-        <a class="link-arrow" href="shop.html">كل القطع <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
+        <a class="link-arrow" href="shop.html?u=1">كل القطع الفريدة <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
       </div>
-
-      <div class="halls__track">
-        <a class="hall" href="shop.html?c=incense">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="700" height="700" alt="مبخرة «الكهف التراثي» المنحوتة من الخشب"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=700,onerror=redirect,format=auto/jmzez/Ae48eEBdrWynnYiAAV1y9ecsvKdGdc3cUdNQVRmO.png"></div>
-          </figure>
-          <div class="hall__name"><h3>المباخر</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">للمجالس والضيافة</p>
-        </a>
-        <a class="hall" href="shop.html?c=sculpture">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="600" height="600" alt="منحوتة الباب التراثي القوسي"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=600,onerror=redirect,format=auto/jmzez/Be4eAMzUpInacjQrN8e23yqjVTXl8soO61x9dmTX.png"></div>
-          </figure>
-          <div class="hall__name"><h3>المنحوتات</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">قطع من جذوع وجذور طبيعية</p>
-        </a>
-        <a class="hall" href="shop.html?c=stone">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="500" height="500" alt="حجر الجمشت البنفسجي على قاعدة من جذع خشبي"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=500,onerror=redirect,format=auto/jmzez/5Uz57uoEoYsBNSIHnUUZqd77fzfT2T0WaSQp4UQ4.png"></div>
-          </figure>
-          <div class="hall__name"><h3>الحجريات</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">أحجار طبيعية على قواعد خشبية</p>
-        </a>
-        <a class="hall" href="shop.html?c=najdi">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="500" height="500" alt="منحوتة خشبية لباب نجدي"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=500,onerror=redirect,format=auto/jmzez/czSvIO21ZZdzYwHwM7DX3N5csis6c1UldQ8jq8eB.jpg"></div>
-          </figure>
-          <div class="hall__name"><h3>الأبواب النجدية</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">تراثنا محفور بالخشب</p>
-        </a>
-        <a class="hall" href="shop.html?c=furniture">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="600" height="600" alt="طقم طاولات دائرية من الخشب الطبيعي"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=600,onerror=redirect,format=auto/jmzez/WCkUJyujGXewIQnqN3FHTJUyk0gfM2gpsUD84f2c.jpg"></div>
-          </figure>
-          <div class="hall__name"><h3>الأثاث</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">طاولات ومرايا</p>
-        </a>
-        <a class="hall" href="shop.html?c=decor">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="600" height="600" alt="فازة خشبية بعروق ملونة طبيعية"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=600,onerror=redirect,format=auto/jmzez/FhoDXKGWpKS3vFb98MXY0vexTHvPhNXGLYvevQgV.jpg"></div>
-          </figure>
-          <div class="hall__name"><h3>الديكور</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">فازات، صحون، جداريات</p>
-        </a>
-        <a class="hall" href="shop.html?c=gifts">
-          <figure class="arch" data-reveal="arch">
-            <span class="arch__crown" data-ornament></span>
-            <div class="arch__frame"><img loading="lazy" width="800" height="800" alt="هدية من التراث النجدي في علبة فاخرة"
-              src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=800,onerror=redirect,format=auto/jmzez/1ZzWvlB787KLGYTpE3mmBcxapmYJ5nm9HlEtjasH.jpg"></div>
-          </figure>
-          <div class="hall__name"><h3>الهدايا</h3><svg class="icon icon--dir"><use href="#i-arrow"/></svg></div>
-          <p class="hall__note">هدايا جاهزة بعلبها للمناسبات</p>
-        </a>
-      </div>
+      <div class="unique__layout" data-render="unique"></div>
     </div>
   </section>
 
-  <!-- ===== Unique pieces wall ===== -->
-  <section class="sec wall" aria-labelledby="wall-title">
+  <!-- ===== Offers ===== -->
+  <section class="sec offers2 on-dark" aria-labelledby="offers-title">
+    <div class="najdi-band" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">نسخة واحدة فقط</p>
-        <h2 id="wall-title">قطع لا تتكرر</h2>
-        <p>الخشب الطبيعي ما يعطي نفس الشكل مرتين. هذه القطع موجودة بنسخة واحدة، وإذا راحت ما ترجع.</p>
+      <div class="offers2__head">
+        <p class="offers2__big num" data-max-discount>%59<small>خصم يصل إلى</small></p>
+        <div class="offers2__title">
+          <p class="eyebrow">لفترة محدودة</p>
+          <h2 id="offers-title">عروض المعرض</h2>
+        </div>
+        <div class="offers2__nav">
+          <button class="round-btn round-btn--prev" type="button" aria-label="السابق" data-strip-prev="offers"><svg class="icon icon--sm"><use href="#i-arrow"/></svg></button>
+          <button class="round-btn round-btn--next" type="button" aria-label="التالي" data-strip-next="offers"><svg class="icon icon--sm"><use href="#i-arrow"/></svg></button>
+          <a class="link-arrow" href="shop.html?sale=1">كل العروض</a>
+        </div>
       </div>
-      <div class="wall__grid" data-render="unique"></div>
     </div>
+    <div class="strip2" id="strip-offers" data-render="offers" tabindex="0" aria-label="منتجات العروض، مرّر أفقياً"></div>
   </section>
 
   <!-- ===== Story: from trunk to masterpiece ===== -->
@@ -260,60 +226,40 @@
         <p class="eyebrow">كيف تُصنع القطعة</p>
         <h2 id="story-title">من الجذع إلى التحفة</h2>
       </div>
-      <div class="story__rings" aria-hidden="true" data-rings></div>
+      <div class="story__rings" aria-hidden="true" data-rings="story"></div>
       <div class="steps">
         <div class="story__progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-        <article class="step">
-          <span class="step__no num">01</span>
-          <h3>الجذع</h3>
-          <p>نختار جذوعاً وجذوراً من الخشب الطبيعي، ونترك شكلها الأصلي يقرر شكل القطعة.</p>
-        </article>
-        <article class="step">
-          <span class="step__no num">02</span>
-          <h3>الإزميل</h3>
-          <p>تُنحت كل قطعة يدوياً في مصنعنا في إندونيسيا: الأبواب، النقوش، والخط العربي، تفصيلاً بعد تفصيل.</p>
-        </article>
-        <article class="step">
-          <span class="step__no num">03</span>
-          <h3>الصقل</h3>
-          <p>نصقل الخشب حتى تظهر عروقه وحلقاته، فتبقى كل قطعة شاهدة على عمر الشجرة اللي جاءت منها.</p>
-        </article>
-        <article class="step">
-          <span class="step__no num">04</span>
-          <h3>بيتك</h3>
-          <p>تصلك القطعة في السعودية جاهزة تأخذ مكانها: في المجلس، المدخل، أو على مكتبك.</p>
-        </article>
+        <article class="step"><span class="step__no num">01</span><h3>الجذع</h3><p>نختار جذوعاً وجذوراً من الخشب الطبيعي، ونترك شكلها الأصلي يقرر شكل القطعة.</p></article>
+        <article class="step"><span class="step__no num">02</span><h3>الإزميل</h3><p>تُنحت كل قطعة يدوياً في مصنعنا في إندونيسيا: الأبواب، النقوش، والخط العربي، تفصيلاً بعد تفصيل.</p></article>
+        <article class="step"><span class="step__no num">03</span><h3>الصقل</h3><p>نصقل الخشب حتى تظهر عروقه وحلقاته، فتبقى كل قطعة شاهدة على عمر الشجرة اللي جاءت منها.</p></article>
+        <article class="step"><span class="step__no num">04</span><h3>بيتك</h3><p>تصلك القطعة في السعودية جاهزة تأخذ مكانها: في المجلس، المدخل، أو على مكتبك.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- ===== Offers ===== -->
-  <section class="sec offers" aria-labelledby="offers-title">
-    <div class="wrap">
-      <div class="sec-head sec-head--split">
-        <div>
-          <p class="eyebrow">لفترة محدودة</p>
-          <h2 id="offers-title">عروض المعرض</h2>
-        </div>
-        <a class="link-arrow" href="shop.html?sale=1">كل العروض <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
-    <div class="strip" data-render="offers" tabindex="0" aria-label="منتجات العروض، مرّر أفقياً"></div>
-  </section>
-
-  <!-- ===== Majlis: incense & gifts (typographic moment) ===== -->
+  <!-- ===== Majlis: incense & gifts ===== -->
   <section class="majlis" aria-labelledby="majlis-title">
     <h2 class="majlis__type" id="majlis-title" data-drift>لمجلسٍ <span>يليق بضيفك</span></h2>
-    <div class="majlis__row">
-      <div class="majlis__intro">
-        <div class="orn-rule orn-rule--start" data-ornament data-draw></div>
-        <p>مباخر منحوتة من الخشب الطبيعي بوعاء مقاوم للحرارة، وهدايا من التراث النجدي جاهزة بعلبها للأعياد ومباركة البيوت الجديدة.</p>
-        <div class="links">
-          <a class="link-arrow" href="shop.html?c=incense">كل المباخر <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
-          <a class="link-arrow" href="shop.html?c=gifts">الهدايا <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
+    <div class="majlis__body">
+      <div class="mbanner on-dark">
+        <div>
+          <h3>مباخر تُهدى وتُورث</h3>
+          <p>منحوتة من الخشب الطبيعي بوعاء مقاوم للحرارة، وهدايا من التراث النجدي جاهزة بعلبها للأعياد ومباركة البيوت.</p>
         </div>
+        <div class="mbanner__links">
+          <a class="btn btn--gold" href="shop.html?c=incense">كل المباخر</a>
+          <a class="link-arrow" href="shop.html?c=gifts">الهدايا</a>
+        </div>
+        <div class="mbanner__shelf" data-render="shelf"></div>
       </div>
-      <div class="majlis__grid" data-render="incense"></div>
+      <div class="majlis__side">
+        <div class="tabs-row" role="tablist" aria-label="المجلس" data-majlis-tabs>
+          <button class="chip" type="button" role="tab" aria-selected="true" data-mtab="incense">المباخر</button>
+          <button class="chip" type="button" role="tab" aria-selected="false" data-mtab="gifts">الهدايا</button>
+          <button class="chip" type="button" role="tab" aria-selected="false" data-mtab="najdi">من التراث النجدي</button>
+        </div>
+        <div class="majlis__grid" data-render="majlis"></div>
+      </div>
     </div>
   </section>
 
@@ -407,12 +353,23 @@
         </ul>
       </div>
     </div>
+    <div class="footer__trust">
+      <div class="pay-row" aria-label="طرق الدفع">
+        <span class="pay">مدى</span><span class="pay">VISA</span><span class="pay">Mastercard</span><span class="pay">Apple Pay</span><span class="pay">STC Pay</span><span class="pay">تحويل بنكي</span><span class="pay pay--tabby">tabby</span><span class="pay pay--tamara">tamara</span>
+      </div>
+      <div class="footer__legal">
+        <span>السجل التجاري: <b class="num">7013469858</b></span>
+        <span>الرقم الضريبي: <b>يُضاف لاحقاً</b></span>
+        <span>متجر على منصة <b>سلة</b></span>
+      </div>
+    </div>
     <div class="footer__bottom">
       <span>© <span class="num">2026</span> روائع النحت. جميع الحقوق محفوظة.</span>
       <span>الأسعار بالريال السعودي</span>
     </div>
   </div>
 </footer>
+
 
 <a class="wa-float" href="https://wa.me/966555131045" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
   <svg class="icon"><use href="#i-wa"/></svg>
@@ -432,8 +389,14 @@
     <p class="placeholder-note" data-checkout-msg hidden>نسخة تجريبية: إتمام الطلب سيُربط بالمتجر لاحقاً.</p>
   </div>
 </aside>
+<div class="sheet" id="quick" role="dialog" aria-modal="true" aria-labelledby="quick-title" data-lenis-prevent>
+  <div class="sheet__grip" aria-hidden="true"></div>
+  <button class="icon-btn sheet__close" type="button" aria-label="إغلاق" data-quick-close><svg class="icon"><use href="#i-close"/></svg></button>
+  <div data-quick-body></div>
+</div>
 <div class="toast" role="status" aria-live="polite" data-toast></div>
 <!--/footer-->
+
 
 <script src="js/products.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
