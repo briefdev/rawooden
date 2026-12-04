@@ -54,8 +54,8 @@
         <button class="btn" type="button" data-add-main><svg class="icon icon--sm"><use href="#i-bag"/></svg> أضف للسلة</button>
       </div>
       <div class="bnpl">
-        <div class="bnpl__row"><span class="bnpl__logo bnpl__logo--tabby">tabby</span><span>قسّمها على 4 دفعات بقيمة <b class="num" data-bnpl></b> بدون فوائد</span></div>
-        <div class="bnpl__row"><span class="bnpl__logo bnpl__logo--tamara">tamara</span><span>ادفع لاحقاً أو قسّمها على 3 دفعات بدون رسوم</span></div>
+        <div class="bnpl__row"><img class="bnpl__logo" src="assets/img/pay/tabby.png" width="183" height="72" alt="تابي"><span>قسّمها على 4 دفعات بقيمة <b class="num" data-bnpl></b> بدون فوائد</span></div>
+        <div class="bnpl__row"><img class="bnpl__logo" src="assets/img/pay/tamara.png" width="72" height="72" alt="تمارا"><span>ادفع لاحقاً أو قسّمها على 3 دفعات بدون رسوم</span></div>
       </div>
       <a class="wa-ask" href="${waLink(askText)}" target="_blank" rel="noopener">
         <svg class="icon"><use href="#i-wa"/></svg> عندك سؤال عن القطعة؟ كلّمنا على واتساب

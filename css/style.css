@@ -757,15 +757,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* ---------- BNPL (Tabby / Tamara) ---------- */
 .bnpl { display: grid; gap: var(--s-2); }
 .bnpl__row { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2) var(--s-3); border: 1px solid var(--line); background: var(--surface); font-size: var(--t-sm); }
-.bnpl__logo { flex: none; font-family: var(--f-body); font-weight: 700; font-size: 13px; padding: 1px 10px; border-radius: 4px; direction: ltr; letter-spacing: 0; }
-.bnpl__logo--tabby { background: #3effc0; color: #12181c; }
-.bnpl__logo--tamara { background: linear-gradient(90deg, #f7c3a8, #e9b6d8); color: #1d1d1b; }
+.bnpl__logo { flex: none; width: auto; height: 26px; border-radius: 5px; }
 
 /* ---------- Footer extras ---------- */
 .pay-row { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
-.pay { font-size: 12px; font-weight: 600; line-height: 1; padding: 7px 10px; background: var(--cream); color: var(--walnut); border-radius: 3px; direction: ltr; }
-.pay--tabby { background: #3effc0; color: #12181c; }
-.pay--tamara { background: linear-gradient(90deg, #f7c3a8, #e9b6d8); color: #1d1d1b; }
+.pay { display: grid; place-items: center; width: 60px; height: 38px; padding: 5px 7px; background: #fff; border-radius: 5px; }
+.pay img { width: auto; height: auto; max-width: 100%; max-height: 28px; object-fit: contain; }
 .footer__trust { grid-column: 1 / -1; display: grid; gap: var(--s-4); padding-top: var(--s-5); border-top: 1px solid rgba(198, 162, 90, 0.2); }
 .footer__legal { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-6); font-size: var(--t-xs); }
 .footer__legal b { color: var(--cream); font-weight: 500; }
