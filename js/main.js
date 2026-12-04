@@ -205,6 +205,7 @@
   const SCRIMMED = ['cart', 'mobile-menu', 'quick'];
   function lockScroll(on) {
     document.documentElement.style.overflow = on ? 'hidden' : '';
+    document.documentElement.classList.toggle('has-panel', on);
     if (window.RW && RW.lenis) on ? RW.lenis.stop() : RW.lenis.start();
   }
   function openPanel(panel, trigger, focusSel) {
@@ -322,12 +323,29 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAll(); });
 
     const header = $('.site-header');
-    const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 8);
+    // WhatsApp float waits until the visitor has scrolled a little
+    const wa = $('.wa-float');
+    const onScroll = () => {
+      if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
+      if (wa) wa.classList.toggle('is-on', window.scrollY > 480);
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
     const form = $('[data-project-form]');
-    if (form) form.addEventListener('submit', (e) => { e.preventDefault(); $('[data-form-msg]', form).classList.add('is-on'); });
+    if (form) form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = form.elements.name.value.trim();
+      const msg = form.elements.message.value.trim();
+      const note = $('[data-form-msg]', form);
+      if (!name || !msg) {
+        note.classList.add('is-on');
+        (name ? form.elements.message : form.elements.name).focus();
+        return;
+      }
+      note.classList.remove('is-on');
+      window.open(waLink(`السلام عليكم، معك ${name}.\nعندي طلب خاص:\n${msg}`), '_blank', 'noopener');
+    });
   }
 
   /* ---------- Hero explorer ---------- */
@@ -556,7 +574,6 @@
         .fromTo('[data-hero-in]', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.08 }, 0.35)
         .from('.ex-item img', { y: 40, opacity: 0, duration: 0.8, stagger: 0.1, clearProps: 'transform,opacity' }, 0.6);
       if (orn) tl.add(drawOrn(orn, 1), 0.9);
-      gsap.to('.hero2__rings', { rotate: 18, ease: 'none', scrollTrigger: { trigger: '.hero2', start: 'top top', end: 'bottom top', scrub: true } });
     }
 
     // Section ornaments draw as they enter
@@ -579,7 +596,14 @@
       const rings = $$('[data-rings] path.ring', story);
       const steps = $$('.step', story);
       const bars = $$('.story__progress span', story);
-      mm.add('(min-width: 0px)', () => {
+      // Phones: a plain vertical timeline whose gold line fills as you scroll
+      const fill = $('[data-steps-fill]', story);
+      if (fill) mm.add('(max-width: 899px)', () => {
+        const tw = gsap.fromTo(fill, { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: $('.steps', story), start: 'top 75%', end: 'bottom 60%', scrub: true } });
+        return () => tw.scrollTrigger && tw.scrollTrigger.kill();
+      });
+      // Larger screens: pinned, rings grow outward through the four steps
+      mm.add('(min-width: 900px)', () => {
         story.classList.add('is-pinned');
         rings.forEach((r) => { r._len = r.getTotalLength(); r.style.strokeDasharray = r._len; });
         const update = (p) => {
@@ -600,14 +624,15 @@
 
     // Majlis headline drifts sideways
     const drift = $('[data-drift]');
-    if (drift) {
+    if (drift) mm.add('(min-width: 1000px)', () => {
       drift.style.whiteSpace = 'nowrap';
-      gsap.fromTo(drift, { x: -10 }, {
+      const tw = gsap.fromTo(drift, { x: -10 }, {
         x: () => Math.max(0, drift.scrollWidth - drift.clientWidth) + 10,
         ease: 'none', invalidateOnRefresh: true,
         scrollTrigger: { trigger: drift.closest('section'), start: 'top bottom', end: 'bottom top', scrub: true },
       });
-    }
+      return () => { tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); drift.style.whiteSpace = ''; gsap.set(drift, { clearProps: 'transform' }); };
+    });
 
     // Cards: short, quiet entrance
     RW.revealCards = (els) => {

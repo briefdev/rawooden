@@ -67,7 +67,7 @@
         <li><a href="shop.html?c=najdi">الأبواب النجدية</a></li>
         <li><a href="shop.html?c=furniture">الأثاث</a></li>
         <li><a href="shop.html?c=gifts">الهدايا</a></li>
-        <li><a href="index.html#projects">مشاريع خاصة</a></li>
+        <li><a href="index.html#projects">طلبات خاصة</a></li>
       </ul>
     </nav>
     <div class="header__actions">
@@ -100,7 +100,7 @@
     <a href="shop.html?c=furniture">الأثاث <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
     <a href="shop.html?c=decor">الديكور <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
     <a href="shop.html?c=gifts">الهدايا <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="index.html#projects">مشاريع خاصة <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
+    <a href="index.html#projects">طلبات خاصة <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
   </nav>
   <div class="mobile-menu__foot">
     <a href="https://wa.me/966555131045" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-wa"/></svg> واتساب</a>
@@ -123,41 +123,39 @@
 
   <!-- ===== Hero: dark gallery with a hall explorer ===== -->
   <section class="hero2 on-dark" aria-labelledby="hero-title">
-    <div class="hero2__rings" aria-hidden="true" data-rings="bg"></div>
-    <div class="hero2__inner">
+    <div class="hero2__inner" data-explorer>
       <div class="hero2__text">
-        <p class="eyebrow" data-hero-in>متجر المنحوتات الخشبية الطبيعية</p>
         <h1 id="hero-title">
           <span class="line"><span>بصمة</span></span>
           <span class="line line--accent"><span>الطبيعة</span></span>
         </h1>
-        <p class="hero2__lead" data-hero-in>مباخر ومنحوتات وأبواب نجدية وأثاث، منحوتة يدوياً من جذوع الخشب الطبيعي في مصنعنا، وتوصلك لباب بيتك.</p>
+        <p class="hero2__lead" data-hero-in>تحف من الخشب الطبيعي، منحوتة يدوياً في مصنعنا.</p>
         <div class="hero2__cta" data-hero-in>
           <a class="btn btn--gold" href="shop.html">تسوّق كل القطع</a>
-          <a class="link-arrow" href="shop.html?sale=1">عروض المعرض <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
         </div>
-        <dl class="hero2__stats" data-hero-in>
-          <div><dt>قطعة في المتجر</dt><dd class="num">+380</dd></div>
-          <div><dt>صالات للتسوق</dt><dd class="num">7</dd></div>
-          <div><dt>نحت يدوي</dt><dd>بمصنعنا</dd></div>
-        </dl>
       </div>
 
-      <div class="explorer" data-explorer data-hero-in>
-        <div class="explorer__tabs" role="tablist" aria-label="تصفّح الصالات" data-ex-tabs></div>
-        <div class="explorer__stage" data-ex-stage>
-          <span class="arch__crown" data-ornament></span>
+      <div class="explorer__tabs" role="tablist" aria-label="تصفّح الصالات" data-ex-tabs data-hero-in></div>
+      <div class="explorer__stage" data-ex-stage data-hero-in>
+        <span class="arch__crown" data-ornament></span>
+      </div>
+      <div class="explorer__foot" data-hero-in>
+        <div>
+          <p class="explorer__name" data-ex-name>المباخر</p>
+          <p class="explorer__meta" data-ex-meta></p>
         </div>
-        <div class="explorer__foot">
-          <div>
-            <p class="explorer__name" data-ex-name>المباخر</p>
-            <p class="explorer__meta" data-ex-meta></p>
-          </div>
-          <a class="btn btn--light" href="shop.html?c=incense" data-ex-link>تسوّق الصالة</a>
-        </div>
+        <a class="btn btn--light" href="shop.html?c=incense" data-ex-link>تسوّق الصالة</a>
       </div>
     </div>
   </section>
+
+  <!-- ===== Trust strip ===== -->
+  <ul class="trust" aria-label="لماذا روائع النحت">
+    <li>نحت يدوي في مصنعنا</li>
+    <li><span class="num">+380</span> قطعة</li>
+    <li>توصيل داخل السعودية</li>
+    <li>تقسيط مع تابي</li>
+  </ul>
 
   <!-- ===== Shop by hall ===== -->
   <section class="halls2" aria-labelledby="halls-title">
@@ -229,6 +227,7 @@
       <div class="story__rings" aria-hidden="true" data-rings="story"></div>
       <div class="steps">
         <div class="story__progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <span class="steps__line" aria-hidden="true"><i data-steps-fill></i></span>
         <article class="step"><span class="step__no num">01</span><h3>الجذع</h3><p>نختار جذوعاً وجذوراً من الخشب الطبيعي، ونترك شكلها الأصلي يقرر شكل القطعة.</p></article>
         <article class="step"><span class="step__no num">02</span><h3>الإزميل</h3><p>تُنحت كل قطعة يدوياً في مصنعنا في إندونيسيا: الأبواب، النقوش، والخط العربي، تفصيلاً بعد تفصيل.</p></article>
         <article class="step"><span class="step__no num">03</span><h3>الصقل</h3><p>نصقل الخشب حتى تظهر عروقه وحلقاته، فتبقى كل قطعة شاهدة على عمر الشجرة اللي جاءت منها.</p></article>
@@ -263,52 +262,24 @@
     </div>
   </section>
 
-  <!-- ===== Projects / custom work ===== -->
-  <section class="sec projects" id="projects" aria-labelledby="projects-title">
-    <div class="wrap wrap--narrow projects__box">
-      <div class="projects__text">
-        <p class="eyebrow">للمصممين والمشاريع</p>
-        <h2 id="projects-title">نحت على مقاس مشروعك</h2>
-        <p>تصمم فيلا، فندقاً، مطعماً أو مكتباً؟ ننفّذ قطعاً بمقاسات خاصة تناسب المكان.</p>
-        <ul class="projects__list">
-          <li>أبواب نجدية ومداخل منحوتة</li>
-          <li>جداريات وقطع فنية للواجهات والاستقبال</li>
-          <li>طاولات ومرايا من الخشب الطبيعي بمقاسات خاصة</li>
-          <li>كميات للهدايا الرسمية والمناسبات</li>
-        </ul>
-        <a class="link-arrow" href="https://wa.me/966555131045?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AE%D8%A7%D8%B5" target="_blank" rel="noopener">
-          أو كلّمنا مباشرة على واتساب <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg>
-        </a>
+  <!-- ===== Custom requests ===== -->
+  <section class="sec custom" id="projects" aria-labelledby="custom-title">
+    <div class="wrap wrap--narrow custom__box">
+      <div class="custom__text">
+        <h2 id="custom-title">عندك طلب خاص؟</h2>
+        <p>مقاس خاص، كمية هدايا، أو قطعة لمشروعك. اكتب لنا فكرتك ونرد عليك على واتساب.</p>
       </div>
-
-      <form class="form" data-project-form novalidate>
-        <span data-ornament class="form__orn"></span>
-        <div class="form__row">
-          <div class="field">
-            <label for="pf-name">الاسم</label>
-            <input id="pf-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="pf-phone">رقم الجوال</label>
-            <input id="pf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="05xxxxxxxx" required>
-          </div>
+      <form class="form custom__form" data-project-form novalidate>
+        <div class="field">
+          <label for="pf-name">الاسم</label>
+          <input id="pf-name" name="name" type="text" autocomplete="name" required>
         </div>
         <div class="field">
-          <label for="pf-type">نوع المشروع</label>
-          <select id="pf-type" name="type">
-            <option>بيت أو فيلا</option>
-            <option>فندق أو مطعم</option>
-            <option>مكتب تصميم داخلي</option>
-            <option>هدايا بكميات</option>
-            <option>غير ذلك</option>
-          </select>
+          <label for="pf-msg">طلبك</label>
+          <textarea id="pf-msg" name="message" rows="3" placeholder="مثلاً: باب نجدي بمقاس 120×220، أو 20 مبخرة هدايا لمناسبة…" required></textarea>
         </div>
-        <div class="field">
-          <label for="pf-msg">فكرتك</label>
-          <textarea id="pf-msg" name="message" placeholder="المكان، المقاسات التقريبية، أي صور أو أفكار عندك…"></textarea>
-        </div>
-        <button class="btn btn--block" type="submit">أرسل الطلب</button>
-        <p class="placeholder-note form__msg" role="status" data-form-msg>نموذج تجريبي: الإرسال غير مفعّل في هذه النسخة. استخدم واتساب حالياً.</p>
+        <button class="btn btn--block" type="submit"><svg class="icon icon--sm"><use href="#i-wa"/></svg> أرسل الطلب على واتساب</button>
+        <p class="form__msg" role="status" data-form-msg>اكتب اسمك وطلبك أولاً.</p>
       </form>
     </div>
   </section>
