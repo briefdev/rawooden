@@ -1,233 +1,200 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>قطعة | روائع النحت</title>
-  <meta name="description" content="قطعة منحوتة يدوياً من الخشب الطبيعي من روائع النحت.">
-  <meta property="og:type" content="product">
-  <meta property="og:locale" content="ar_SA">
-  <meta property="og:site_name" content="روائع النحت">
-  <meta property="og:title" content="قطعة | روائع النحت">
-  <meta property="og:description" content="قطعة منحوتة يدوياً من الخشب الطبيعي من روائع النحت.">
-  <meta property="og:image" content="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=1200,onerror=redirect,format=auto/jmzez/iNjGr6EBAtYh2vMpphNKdhDCQxVz3twwe9D2r69V.png">
-  <meta name="theme-color" content="#24180c">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.salla.sa" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Markazi+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script>
-    (function (d) {
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        d.classList.add('motion');
-        setTimeout(function () { if (!window.gsap) d.classList.remove('motion'); }, 2500);
-      }
-    })(document.documentElement);
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القطعة | روائع النحت</title>
+<meta name="theme-color" content="#ffffff">
+<!--
+  ثيم روائع النحت — نسخة 16 (نموذج HTML للتحويل إلى ثيم سلة)
+  هذه الصفحة: المنتج — في سلة: pages/product/single + salla-product-options + salla-add-product-button
+  الصفحات: index.html (الرئيسية)، category.html (القسم)، product.html (المنتج)، cart.html (السلة)، checkout.html (إتمام الطلب).
+  المشترك: assets/css/theme.css، assets/js/data.js (البيانات)، assets/js/app.js (الهيدر، السلة، النوافذ، الشرائط).
+  النوافذ المنبثقة (طلب سريع، طلبات الجملة، أعلمني، الدخول، القائمة، البحث، السلة) موجودة في كل الصفحات.
+  ملاحظة: أسعار المقاسات توضيحية (في المتجر حاليًا كل المقاسات بالسعر نفسه).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="assets/js/i18n.js"></script>
+<link rel="stylesheet" href="assets/css/theme.css">
 </head>
-<body data-page="product">
-<!--#sprite-->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <!-- Hand-drawn icon set: slightly uneven strokes, like a carver's pencil sketch -->
-  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.2 8.3c4.6-.3 9.1-.3 13.7-.1l.7 11.9c-5 .5-10 .6-15.1.1z"/><path d="M8.6 10.5c-.4-6.3 7.2-6.6 6.8-.1"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><path d="M10.6 4.3c3.8-.2 6.5 2.6 6.3 6.3-.1 3.6-2.9 6.4-6.5 6.3-3.6-.1-6.2-2.8-6.1-6.4.1-3.6 2.7-6.1 6.3-6.2z"/><path d="M15.3 15.4c1.7 1.7 3.1 3.2 4.7 4.8"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7.2c5-.4 11 .2 16-.2M4 12.1c6-.3 10 .3 16-.1M8 17c4 .3 8-.2 12 .1"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.8c4.5 4.4 8.5 8.3 12.9 12.5M18.2 5.6c-4.2 4.4-8.2 8.4-12.5 12.8"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12.2c-5-.3-11 .1-15.5-.2"/><path d="M9.6 6.8C8 8.8 6.3 10.6 4.5 12c1.9 1.4 3.6 3.2 4.9 5.3"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.6c4.9-.1 8.5 3.6 8.4 8.3-.1 4.6-3.8 8.3-8.4 8.2-1.5 0-2.8-.4-4-1l-4.2 1.2L5 16.3c-.9-1.3-1.4-2.8-1.4-4.4 0-4.6 3.6-8.2 8.4-8.3z"/><path d="M9 8.5c-.4 2.4 2.6 6.4 5.9 6.8l.9-1.4-1.9-1.1-.9.8c-1.1-.6-2-1.6-2.5-2.6l.8-.9-1-1.9z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.2 4.2 9.4 4l1.4 4.2-1.9 1.4c1 2.3 3.1 4.5 5.5 5.6l1.4-2 4.2 1.4-.2 3.3c-.2 1.3-1.2 2.1-2.5 2C10.4 19.4 4.6 13.6 4.1 6.7c-.1-1.4.8-2.4 2.1-2.5z"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.2c-.2 4.3.2 9.3 0 13.6M5.2 12.1c4.3-.3 9.3.1 13.6-.1"/></symbol>
-  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.2 12.1c4.3-.3 9.3.1 13.6-.1"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6c1.6 1.5 3 3 4.4 4.6 3-3.8 6.1-7.3 9.6-10.6"/></symbol>
-  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M14.6 6.2c-1.9 2-3.8 3.9-5.6 5.8 1.9 1.9 3.8 3.8 5.6 5.8"/></symbol>
-</svg>
-<!--/sprite-->
+<body>
+<!-- شاشة البداية: الشعار ونقشه يُرسم -->
+<div class="pre" id="pre" aria-hidden="true"><div class="box">
+  <img src="https://cdn.salla.sa/jmzez/GPHZiN9v08ArpWF4kD2JsbpQ6QLOUHuIbnUcSwUC.png" alt="" onerror="this.remove()">
+  <svg class="orn" viewBox="0 0 200 30"><path class="ln" pathLength="1" d="M92 15C80 15 74 6 62 8 52 10 52 23 62 22 69 21 68 13 61 14M46 15H20M20 15c-6 0-8-5-4-7"/><path class="ln" pathLength="1" d="M108 15C120 15 126 6 138 8 148 10 148 23 138 22 131 21 132 13 139 14M154 15H180M180 15c6 0 8-5 4-7"/><path class="dia" d="M100 8l6 7-6 7-6-7z"/></svg>
+</div></div>
+<script>try{if(sessionStorage.getItem("rwPre"))document.getElementById("pre").classList.add("done");sessionStorage.setItem("rwPre","1")}catch(e){}</script>
 
-<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<div class="ann">اشترِ الآن وقسّط على <b>4 دفعات بدون فوائد</b> مع تابي وتمارا</div>
 
-<!--#header-->
-<header class="site-header" id="top">
-  <div class="header__inner">
-    <button class="icon-btn menu-toggle" type="button" aria-label="فتح القائمة" aria-controls="mobile-menu" aria-expanded="false" data-menu-open>
-      <svg class="icon"><use href="#i-menu"/></svg>
-    </button>
-    <a class="header__logo" href="index.html" aria-label="روائع النحت — الصفحة الرئيسية">
-      <img src="assets/logo.png" alt="روائع النحت" width="449" height="153">
-    </a>
-    <nav class="header__nav" aria-label="القائمة الرئيسية">
-      <ul>
-        <li><a href="shop.html">كل القطع</a></li>
-        <li><a href="shop.html?c=incense">المباخر</a></li>
-        <li><a href="shop.html?c=sculpture">المنحوتات</a></li>
-        <li><a href="shop.html?c=najdi">الأبواب النجدية</a></li>
-        <li><a href="shop.html?c=furniture">الأثاث</a></li>
-        <li><a href="shop.html?c=gifts">الهدايا</a></li>
-        <li><a href="index.html#projects">طلبات خاصة</a></li>
-      </ul>
-    </nav>
-    <div class="header__actions">
-      <button class="icon-btn" type="button" aria-label="بحث" aria-controls="search-panel" aria-expanded="false" data-search-open>
-        <svg class="icon"><use href="#i-search"/></svg>
-      </button>
-      <button class="icon-btn" type="button" aria-label="السلة" aria-controls="cart" aria-expanded="false" data-cart-open>
-        <svg class="icon"><use href="#i-bag"/></svg>
-        <span class="cart-count num" data-cart-count data-count="0">0</span>
-      </button>
+<header class="hdr" id="hdr" data-salla-component="header">
+  <div class="wrap hrow">
+    <div class="s">
+      <button class="ib menu-ib" aria-label="القائمة" onclick="openMenu()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h11"/></svg></button>
+      <button class="ib" aria-label="البحث" onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    </div>
+    <a class="logo" href="index.html" aria-label="روائع النحت"><img src="https://cdn.salla.sa/jmzez/GPHZiN9v08ArpWF4kD2JsbpQ6QLOUHuIbnUcSwUC.png" alt="روائع النحت" onerror="this.outerHTML='<span>روائع النحت</span>'"></a>
+    <nav class="dnav" id="dnav" aria-label="الأقسام"></nav>
+    <div class="e">
+      <a class="ib lang" id="langBtn" href="?lang=en" aria-label="English" lang="en">EN</a>
+      <button class="ib acc-d" aria-label="حسابي" onclick="openLogin()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.3-3.6 4.3-5.5 8-5.5s6.7 1.9 8 5.5"/></svg></button>
+      <button class="ib" aria-label="المفضلة" onclick="toast('المفضلة')"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+      <button class="ib cart-target" aria-label="السلة" onclick="openCart()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="badge cartn" hidden>0</span></button>
     </div>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="القائمة" data-lenis-prevent>
-  <div class="mobile-menu__top">
-    <img src="assets/logo.png" alt="روائع النحت" width="449" height="153">
-    <button class="icon-btn" type="button" aria-label="إغلاق القائمة" data-menu-close>
-      <svg class="icon"><use href="#i-close"/></svg>
-    </button>
-  </div>
-  <nav aria-label="قائمة الجوال">
-    <a href="shop.html">كل القطع <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?sale=1">العروض <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <p class="mobile-menu__label">الصالات</p>
-    <a href="shop.html?c=incense">المباخر <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=sculpture">المنحوتات <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=najdi">الأبواب النجدية <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=stone">الحجريات <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=furniture">الأثاث <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=decor">الديكور <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="shop.html?c=gifts">الهدايا <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-    <a href="index.html#projects">طلبات خاصة <svg class="icon icon--dir"><use href="#i-chev"/></svg></a>
-  </nav>
-  <div class="mobile-menu__foot">
-    <a href="https://wa.me/966555131045" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-wa"/></svg> واتساب</a>
-    <a href="tel:+966555131045"><svg class="icon icon--sm"><use href="#i-phone"/></svg> <span class="num" dir="ltr">+966 55 513 1045</span></a>
-  </div>
-</div>
+<main>
+<!-- =================================== المنتج =================================== -->
+<div id="v-prod">
+  <div class="wrap pp">
+    <div class="crumb" style="margin-bottom:10px"><a href="index.html">الرئيسية</a><span>/</span><a href="#" id="ppCatLink"></a></div>
+    <div class="pp-grid">
+      <div class="gal">
+        <div class="gal-stage">
+        <div class="gal-main" id="galMain"></div>
+        <span class="gal-count" id="galCount"></span>
+        <div class="gal-acts"><button aria-label="المفضلة" onclick="toast('أُضيفت للمفضلة')"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button><button aria-label="مشاركة" onclick="shareProduct()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg></button></div>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div>
+        <span class="cat" id="ppCat" style="font-size:12.5px;color:var(--muted)"></span>
+        <h1 id="ppName"></h1>
+        <a class="rating" href="#ppReviews"><span class="st">★★★★★</span><span>تقييم المتجر 5.0</span></a>
+        <div class="pp-price"><span class="price" id="ppPrice"></span><span class="for" id="ppFor"></span></div>
+        <div class="bnpl"><div><i class="tb">tabby</i>4 دفعات <b id="ppTabby"></b></div><div><i class="tm">tamara</i>قسّطها <b>على 4 دفعات</b></div></div>
 
+        <div class="pblock" id="ppSizeBlock"></div>
+        <div class="pblock hidden" id="ppOneBlock" style="background:var(--cream);border-color:transparent"><b style="font-size:14px">قطعة فريدة</b><div style="font-size:13px;color:var(--muted)">قطعة واحدة متوفرة. الصورة هي القطعة نفسها التي تصلك.</div></div>
 
-<div class="search-panel" id="search-panel" role="search">
-  <form action="shop.html" method="get">
-    <label class="sr-only" for="q">ابحث في المتجر</label>
-    <input id="q" name="q" type="search" placeholder="ابحث عن مبخرة، باب نجدي، فازة…" autocomplete="off">
-    <button class="icon-btn" type="submit" aria-label="ابحث"><svg class="icon"><use href="#i-search"/></svg></button>
-    <button class="icon-btn" type="button" aria-label="إغلاق البحث" data-search-close><svg class="icon"><use href="#i-close"/></svg></button>
-  </form>
-</div>
-<!--/header-->
-
-<main id="main" data-pdp>
-  <div class="page-head" style="padding-bottom:0">
-    <ol class="crumbs"><li><a href="index.html">الرئيسية</a></li><li><a href="shop.html" data-crumb-group>المتجر</a></li><li data-crumb-name aria-current="page">القطعة</li></ol>
-  </div>
-  <div class="pdp" data-pdp-body>
-    <p class="empty-state">جاري تحميل القطعة…</p>
-  </div>
-  <section class="related" aria-labelledby="related-title">
-    <div class="wrap">
-      <div class="sec-head sec-head--split">
-        <h2 id="related-title">من نفس الصالة</h2>
-        <a class="link-arrow" href="shop.html" data-related-link>عرض الكل <svg class="icon icon--sm icon--dir"><use href="#i-arrow"/></svg></a>
+        <div class="buyrow" id="buyRow">
+          <div class="qty"><button aria-label="زيادة" onclick="ppQty(1)">+</button><output id="ppQ">1</output><button aria-label="إنقاص" onclick="ppQty(-1)">−</button></div>
+          <button class="btn dark press" id="ppAddBtn" onclick="ppAdd(this)">أضف إلى السلة</button>
+        </div>
+        <button class="btn line block press buynow" id="ppBuyNow" onclick="ppBuyNow()">اشترِ الآن</button>
+        <div class="ship">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>شحن لكل مدن المملكة، بتغليف يحمي القطعة</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 12A8.5 8.5 0 0 1 8 19.5L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg><a href="https://wa.me/966555131045" style="color:var(--ok);font-weight:500">محتار في المقاس؟ اسألنا عبر واتساب</a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><a href="#" onclick="openBulk(ppP&&ppP.n);return false" style="color:var(--brand);font-weight:500">تحتاج كمية أو مقاسًا خاصًا؟ اطلب عرض سعر</a></div>
+        </div>
+        <div class="acc">
+          <details open><summary>عن القطعة</summary><div class="bd" id="ppAbout"></div></details>
+          <details><summary>المواصفات</summary><div class="bd"><dl class="specs" id="ppSpecs"></dl></div></details>
+          <details><summary>العناية بالقطعة</summary><div class="bd">امسحها بقطعة قماش جافة، وأبعدها عن الماء والشمس المباشرة لفترات طويلة. يُدهن الخشب بزيت مخصص كل بضعة أشهر ليحافظ على لونه.</div></details>
+        </div>
       </div>
     </div>
-    <div class="strip2" id="strip-related" data-related tabindex="0" aria-label="قطع مشابهة، مرّر أفقياً"></div>
-  </section>
+    <!-- تقييمات القطعة بنفس بطاقات "من بيوت عملائنا" في الرئيسية.
+         في سلة: تقييمات المنتج نفسه (<salla-comments> / بيانات تقييمات المنتج). في النموذج: تقييمات المتجر الحقيقية. -->
+    <section class="sec" style="padding-bottom:0" id="ppReviews">
+      <div class="shead"><div><h2 class="h2">تقييمات العملاء</h2><p class="sub"><span style="color:var(--gold);letter-spacing:2px">★★★★★</span> <b>5.0</b> <span>تقييم المتجر</span></p></div></div>
+      <div class="hscroll revs">
+        <div class="rev" data-r><div class="st">★★★★★</div><p>شيء فوق الخيال، حبيتها مرة. أحلى متجر.</p><small>فاطمه المالكي، أضم</small></div>
+        <div class="rev" data-r><div class="st">★★★★★</div><p>تجربة رائعة وبكررها، وصلتني الطاولة بتفاصيل جميلة.</p><small>عائشه، الدمام</small></div>
+        <div class="rev" data-r><div class="st">★★★★★</div><p>لقيت المتجر بالصدفة، رائع وعجبتني المنتجات.</p><small>عمر عبدالعزيز، جدة</small></div>
+      </div>
+    </section>
+    <section class="sec" style="padding-bottom:0"><div class="shead"><div><h2 class="h2">قد يعجبك أيضًا</h2></div></div><div class="hscroll prail" id="railSim"></div></section>
+  </div>
+  <div class="stickybuy" id="stickyBuy"><div class="t"><b class="price" id="sbPrice"></b><small id="sbSize"></small></div><button class="btn dark press" id="sbBtn" onclick="ppAdd(this)">أضف إلى السلة</button></div>
+</div>
+
+<div class="wrap"><div class="trust" data-salla-component="home.features">
+  <div data-r><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#3b2812" stroke-width="1.6"><path d="M4 20c4-9 8-14 16-16-2 8-7 12-16 16Z"/><path d="M4 20 13 11"/></svg><span><strong>من مصنعنا مباشرة</strong>نحت يدوي في إندونيسيا</span></div>
+  <div data-r><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#3b2812" stroke-width="1.6"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span><strong>ادفع براحتك</strong>مدى وApple Pay وتابي وتمارا</span></div>
+  <div data-r><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#3b2812" stroke-width="1.6"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg><span><strong>شحن لكل المملكة</strong>تغليف يحمي القطعة</span></div>
+  <div data-r><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#3b2812" stroke-width="1.6"><path d="M20.5 12A8.5 8.5 0 0 1 8 19.5L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg><span><strong>اسألنا قبل الطلب</strong>واتساب 0555131045</span></div>
+</div></div>
 </main>
 
-<div class="buybar" data-buybar aria-hidden="true">
-  <span class="price num" data-buybar-price></span>
-  <button class="btn" type="button" data-buybar-add tabindex="-1">أضف للسلة</button>
-</div>
-
-<!--#footer-->
-<footer class="site-footer on-dark">
-  <div class="najdi-band" aria-hidden="true"></div>
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="assets/logo-light.png" alt="روائع النحت" width="449" height="153" loading="lazy">
-      <p class="tagline">بصمة الطبيعة</p>
-      <p>متجر متخصص في القطع الخشبية الطبيعية المنحوتة يدوياً. تُصنع جميع قطعنا في مصنعنا في إندونيسيا، وتصل إلى بيتك في السعودية.</p>
-    </div>
-    <div class="footer__cols">
-      <div>
-        <h2>المتجر</h2>
-        <ul>
-          <li><a href="shop.html?c=incense">المباخر</a></li>
-          <li><a href="shop.html?c=sculpture">المنحوتات</a></li>
-          <li><a href="shop.html?c=najdi">الأبواب النجدية</a></li>
-          <li><a href="shop.html?c=furniture">الأثاث</a></li>
-          <li><a href="shop.html?c=gifts">الهدايا</a></li>
-          <li><a href="shop.html?sale=1">العروض</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>معلومات</h2>
-        <ul>
-          <li><a href="#" data-placeholder-link>من نحن</a></li>
-          <li><a href="#" data-placeholder-link>سياسة الاستبدال والاسترجاع</a></li>
-          <li><a href="#" data-placeholder-link>سياسة الاستخدام والخصوصية</a></li>
-          <li><a href="#" data-placeholder-link>المدونة</a></li>
-        </ul>
-      </div>
-      <div class="footer__contact">
-        <h2>تواصل معنا</h2>
-        <ul>
-          <li><a href="https://wa.me/966555131045" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-wa"/></svg> واتساب</a></li>
-          <li><a href="tel:+966555131045"><svg class="icon icon--sm"><use href="#i-phone"/></svg> <span class="num" dir="ltr">+966 55 513 1045</span></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__trust">
-      <!-- On Salla: replace this row with <salla-payments> (logos come from the store settings) -->
-      <div class="pay-row" aria-label="طرق الدفع">
-        <span class="pay"><img src="assets/img/pay/mada.png" width="180" height="120" alt="مدى" loading="lazy"></span><span class="pay"><img src="assets/img/pay/credit_card.png" width="180" height="120" alt="فيزا وماستركارد" loading="lazy"></span><span class="pay"><img src="assets/img/pay/apple_pay.png" width="180" height="120" alt="Apple Pay" loading="lazy"></span><span class="pay"><img src="assets/img/pay/stc_pay.png" width="240" height="60" alt="STC Pay" loading="lazy"></span><span class="pay"><img src="assets/img/pay/bank.png" width="180" height="120" alt="تحويل بنكي" loading="lazy"></span><span class="pay"><img src="assets/img/pay/tabby.png" width="183" height="72" alt="تابي" loading="lazy"></span><span class="pay"><img src="assets/img/pay/tamara.png" width="72" height="72" alt="تمارا" loading="lazy"></span>
-      </div>
-      <div class="footer__legal">
-        <span>السجل التجاري: <b class="num">7013469858</b></span>
-        <span>الرقم الضريبي: <b>يُضاف لاحقاً</b></span>
-        <span>متجر على منصة <b>سلة</b></span>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© <span class="num">2026</span> روائع النحت. جميع الحقوق محفوظة.</span>
-      <span>الأسعار بالريال السعودي</span>
-    </div>
+<footer class="foot" data-salla-component="footer">
+  <div class="wrap fg">
+    <div><img src="https://cdn.salla.sa/jmzez/GPHZiN9v08ArpWF4kD2JsbpQ6QLOUHuIbnUcSwUC.png" alt="روائع النحت" style="height:40px;width:auto;margin-bottom:10px" onerror="this.remove()"><p style="margin:0;max-width:36em">قطع خشبية وحجرية طبيعية منحوتة يدويًا، تُصنع في مصنعنا في إندونيسيا.</p><!-- أيقونات طرق الدفع من سلة: في الثيم تُستبدل بـ <salla-payments> (الفوتر الافتراضي فيه) وتعرض الطرق المفعّلة في المتجر فقط --><div class="pays payico" aria-label="طرق الدفع"><img src="https://cdn.salla.network/images/payment/mada_mini.png" alt="مدى"><img src="https://cdn.salla.network/images/payment/apple_pay_mini.png" alt="Apple Pay"><img src="https://cdn.salla.network/images/payment/credit_card_mini.png" alt="بطاقة ائتمانية"><img src="https://cdn.salla.network/images/payment/stc_pay_mini.png" alt="STC Pay"><img src="https://cdn.assets.salla.network/static/images/payment/tabby_installment_mini.png" alt="تابي"><img src="https://cdn.assets.salla.network/static/images/payment/tamara_installment_mini.png" alt="تمارا"></div></div>
+    <div><h4>الأقسام</h4><ul id="footCats"></ul></div>
+    <div><h4>المتجر</h4><ul><li><a href="#" onclick="openBulk();return false">طلبات الجملة والطلبات الخاصة</a></li><li><a href="https://rawooden.com/ar/p/BvRvB">تعرّف علينا</a></li><li><a href="https://rawooden.com/ar/blog">المدونة</a></li><li><a href="https://rawooden.com/ar/p/WAmYn">الاستبدال والاسترجاع</a></li><li><a href="https://rawooden.com/ar/p/nPbeq">الخصوصية</a></li></ul></div>
+    <div><h4>تابعنا</h4><ul><li><a href="https://www.instagram.com/rawoodensa">إنستقرام</a></li><li><a href="https://www.tiktok.com/@rawoodensa">تيك توك</a></li><li><a href="https://www.snapchat.com/@rastore.sa">سناب شات</a></li><li><a href="https://wa.me/966555131045">واتساب</a></li></ul></div>
   </div>
+  <div class="wrap legal"><span>السجل التجاري: <b>1010332253</b></span><span class="biz">موثّق في منصة الأعمال</span></div>
+  <div class="wrap copy">جميع الحقوق محفوظة لروائع النحت 2026.</div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/966555131045" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.2C9 3.2 3.3 8.8 3.3 15.8c0 2.4.7 4.7 1.9 6.7L3.2 28.8l6.5-2c1.9 1 4.1 1.6 6.3 1.6 7 0 12.7-5.7 12.7-12.6S23 3.2 16 3.2Zm0 22.9c-2 0-3.9-.6-5.6-1.6l-.4-.2-3.9 1.2 1.3-3.8-.3-.4a10.3 10.3 0 0 1-1.6-5.5c0-5.7 4.7-10.4 10.5-10.4s10.4 4.7 10.4 10.4S21.8 26.1 16 26.1Zm5.7-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.3 3.6 5.7 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg><span>تواصل معنا</span></a>
+<nav class="tabbar" aria-label="التنقل">
+  <button id="tbHome" onclick="go('home')"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg>الرئيسية</button>
+  <button onclick="openMenu()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>الأقسام</button>
+  <button onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>البحث</button>
+  <button class="cart-target-m" onclick="openCart()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>السلة<span class="badge cartn" hidden>0</span></button>
+  <button onclick="openLogin()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.3-3.6 4.3-5.5 8-5.5s6.7 1.9 8 5.5"/></svg>حسابي</button>
+</nav>
 
-<a class="wa-float" href="https://wa.me/966555131045" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
-  <svg class="icon"><use href="#i-wa"/></svg>
-</a>
-
-<div class="scrim" data-scrim></div>
-<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" data-lenis-prevent>
-  <div class="drawer__head">
-    <h2 id="cart-title">سلتك</h2>
-    <button class="icon-btn" type="button" aria-label="إغلاق السلة" data-cart-close><svg class="icon"><use href="#i-close"/></svg></button>
-  </div>
-  <div class="drawer__body" data-cart-items></div>
-  <div class="drawer__foot" data-cart-foot>
-    <div class="drawer__total"><span>المجموع</span><span class="num" data-cart-total>0 ر.س</span></div>
-    <p class="drawer__note">الشحن يُحسب عند إتمام الطلب.</p>
-    <button class="btn btn--block" type="button" data-checkout>إتمام الطلب</button>
-    <p class="placeholder-note" data-checkout-msg hidden>نسخة تجريبية: إتمام الطلب سيُربط بالمتجر لاحقاً.</p>
-  </div>
-</aside>
-<div class="sheet" id="quick" role="dialog" aria-modal="true" aria-labelledby="quick-title" data-lenis-prevent>
-  <div class="sheet__grip" aria-hidden="true"></div>
-  <button class="icon-btn sheet__close" type="button" aria-label="إغلاق" data-quick-close><svg class="icon"><use href="#i-close"/></svg></button>
-  <div data-quick-body></div>
+<div class="scrim" id="scrim" onclick="closeAll()"></div>
+<div class="sheet" id="qvSheet" role="dialog" aria-modal="true" aria-label="طلب سريع">
+  <div class="grab"></div>
+  <div class="sh-h"><h3>طلب سريع</h3><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="sh-b"><div class="qv" id="qv"></div></div>
+  <div class="sh-f"><div class="qty"><button aria-label="زيادة" onclick="qvQty(1)">+</button><output id="qvQ">1</output><button aria-label="إنقاص" onclick="qvQty(-1)">−</button></div><button class="btn dark press" style="flex:1" id="qvAddBtn" onclick="qvAdd(this)">أضف إلى السلة</button></div>
 </div>
-<div class="toast" role="status" aria-live="polite" data-toast></div>
-<!--/footer-->
 
-<script src="js/products.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/main.js" defer></script>
-<script src="js/product.js" defer></script>
+<div class="sheet" id="bulkSheet" role="dialog" aria-modal="true" aria-labelledby="bulkTitle">
+  <div class="grab"></div>
+  <div class="sh-h"><h3 id="bulkTitle">طلبات الجملة والطلبات الخاصة</h3><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="sh-b">
+    <form class="bform" id="bulkForm" novalidate onsubmit="sendBulk(event)">
+      <p class="bform__lead">اكتب طلبك ونرد عليك بعرض سعر خلال يوم عمل.</p>
+      <div class="bform__types" role="radiogroup" aria-label="نوع الطلب">
+        <label><input type="radio" name="btype" value="طلب جملة" checked><span>جملة</span></label>
+        <label><input type="radio" name="btype" value="طلب خاص"><span>طلب خاص</span></label>
+        <label><input type="radio" name="btype" value="هدايا شركات"><span>هدايا شركات</span></label>
+      </div>
+      <label class="fld"><span>الاسم</span><input id="bName" type="text" autocomplete="name" required></label>
+      <label class="fld"><span>رقم الجوال</span><input id="bPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" dir="ltr" required></label>
+      <label class="fld"><span>تفاصيل الطلب</span><textarea id="bMsg" rows="4" placeholder="مثلًا: 30 مبخرة هدايا لمناسبة الشركة، أو باب نجدي بمقاس 120×220 سم" required></textarea></label>
+      <p class="bform__err" id="bErr" role="alert"></p>
+      <div class="bform__acts">
+        <button type="submit" class="btn dark press">إرسال الطلب</button>
+        <button type="button" class="btn wa press" onclick="bulkWA()"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.5 12A8.5 8.5 0 0 1 8 19.5L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg>أرسل لنا عبر واتساب</button>
+      </div>
+    </form>
+    <div class="bdone hidden" id="bulkDone"><div class="bdone__ic">✓</div><h4>وصلنا طلبك</h4><p>بنتواصل معك على رقمك خلال يوم عمل بعرض السعر.</p><button class="btn line press" onclick="closeAll()">تمام</button></div>
+  </div>
+</div>
+<div class="sheet" id="nfSheet" role="dialog" aria-modal="true" aria-labelledby="nfTitle">
+  <div class="grab"></div>
+  <div class="sh-h"><h3 id="nfTitle">أعلمني عند التوفر</h3><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="sh-b"><form class="bform" onsubmit="event.preventDefault();closeAll();toast('بنرسل لك أول ما تتوفر القطعة')"><p class="bform__lead">نرسل لك رسالة أول ما تتوفر: <b id="nfName"></b></p><label class="fld"><span>رقم الجوال</span><input type="tel" inputmode="tel" placeholder="05xxxxxxxx" dir="ltr" required></label><button class="btn dark block press">أعلمني</button></form></div>
+</div>
+<div class="sheet" id="loginSheet" role="dialog" aria-modal="true" aria-labelledby="lgTitle">
+  <div class="grab"></div>
+  <div class="sh-h"><h3 id="lgTitle">تسجيل الدخول</h3><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="sh-b"><form class="bform" onsubmit="event.preventDefault();closeAll();toast('في سلة: يصلك رمز تحقق على جوالك')"><p class="bform__lead">ادخل برقم جوالك، ويصلك رمز تحقق. تتابع طلباتك ومفضلتك من حسابك.</p><label class="fld"><span>رقم الجوال</span><input id="lgPhone" type="tel" inputmode="tel" placeholder="05xxxxxxxx" dir="ltr" required></label><button class="btn dark block press">أرسل رمز التحقق</button></form></div>
+</div>
+<aside class="drawer right" id="menu" aria-label="القائمة">
+  <div class="menu-top"><img src="https://cdn.salla.sa/jmzez/GPHZiN9v08ArpWF4kD2JsbpQ6QLOUHuIbnUcSwUC.png" alt="روائع النحت" style="height:32px;width:auto" onerror="this.outerHTML='<b>روائع النحت</b>'"><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="menu-body" id="menuBody"></div>
+  <div class="menu-foot"><button class="btn dark press" style="height:44px" onclick="openBulk()">طلبات الجملة والطلبات الخاصة</button><a href="https://rawooden.com/ar/p/BvRvB">تعرّف علينا</a><a href="https://rawooden.com/ar/blog">المدونة</a><a href="https://wa.me/966555131045" style="color:var(--ok);font-weight:600">تواصل معنا عبر واتساب</a></div>
+</aside>
+<aside class="drawer left" id="cart" aria-label="السلة">
+  <div class="menu-top"><b style="font-family:var(--head);font-size:19px">سلتك</b><button class="ib" aria-label="إغلاق" onclick="closeAll()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="menu-body" id="cartBody"></div>
+  <div class="menu-foot" id="cartFoot">
+    <div class="fship" id="fship"><p id="fshipTxt"></p><span><i id="fshipBar"></i></span></div>
+    <form class="coupon" onsubmit="event.preventDefault();toast('يُطبَّق كود الخصم عند إتمام الطلب')"><input placeholder="كود الخصم" aria-label="كود الخصم"><button class="btn line">تطبيق</button></form>
+    <div class="tot"><span>المجموع</span><b id="cartTot"></b></div>
+    <p class="cart-note">الأسعار شاملة الضريبة، والشحن يُحسب عند إتمام الطلب.</p>
+    <a class="btn dark block press" href="checkout.html">إتمام الطلب</a>
+    <a class="lnk" href="cart.html" style="text-align:center">عرض السلة كاملة</a></div>
+</aside>
+<div class="searchov" id="searchOv" role="dialog" aria-label="البحث">
+  <div class="sbar"><label class="sbox"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#7a6c5d" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sInput" type="search" placeholder="ابحث عن مبخرة، باب نجدي، جمشت" oninput="doSearch(this.value)"></label><button class="lnk" style="padding:0 6px" onclick="closeAll()">إلغاء</button></div>
+  <div class="sres" id="sRes"></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/product.js"></script>
 </body>
 </html>
